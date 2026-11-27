@@ -1,0 +1,2 @@
+# Python standard library only — no third-party packages required.
+# The tracker uses sqlite3, csv, argparse and datetime, all shipped with Python 3.

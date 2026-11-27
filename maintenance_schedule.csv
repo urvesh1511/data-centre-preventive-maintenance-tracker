@@ -1,0 +1,23 @@
+task_id,equipment_id,task_description,frequency,last_completed,next_due,technician,notes
+T-001,EQ-001,Check UPS alarm panel and load readings,Daily,2026-11-26,2026-11-27,Alex Morgan,No active alarms; load at 62%.
+T-002,EQ-003,Check generator fuel level and coolant temperature,Daily,2026-11-26,2026-11-27,Jordan Lee,Fuel at 88%; coolant normal.
+T-003,EQ-005,Record chiller supply/return water temperatures,Daily,2026-11-25,2026-11-26,Priya Nair,Supply 7.1 C; return 12.4 C.
+T-004,EQ-007,Inspect CRAC unit for condensate leaks and filter condition,Weekly,2026-11-20,2026-11-27,Sam Carter,Filter slightly dusty; replace at next monthly service.
+T-005,EQ-001,Test UPS battery string voltages,Weekly,2026-11-19,2026-11-26,Alex Morgan,One jar reading 12.1 V; monitor weekly.
+T-006,EQ-009,Check chilled water pump vibration and bearing temperature,Weekly,2026-11-21,2026-11-28,Riley Chen,Vibration within limits.
+T-007,EQ-011,Thermal scan of main switchgear busbars,Monthly,2026-10-28,2026-11-28,Dana Kim,No hot spots above 65 C.
+T-008,EQ-005,Chiller oil analysis and refrigerant level check,Monthly,2026-10-30,2026-11-30,Priya Nair,Oil sample sent to lab; awaiting results.
+T-009,EQ-008,Replace CRAH air filters and clean condensate drain,Monthly,2026-10-15,2026-11-15,Sam Carter,Filters replaced; drain cleared.
+T-010,EQ-010,"Inspect AHU belts, bearings and damper operation",Monthly,2026-10-20,2026-11-20,Chris Novak,Belt tension adjusted.
+T-011,EQ-002,UPS battery impedance test and torque check,Quarterly,2026-08-25,2026-11-25,Alex Morgan,Two jars flagged for replacement in Q1 2027.
+T-012,EQ-003,Generator load-bank test at 80% load for 2 hours,Quarterly,2026-08-30,2026-11-30,Jordan Lee,Passed; exhaust temp normal.
+T-013,EQ-004,Generator load-bank test at 80% load for 2 hours,Quarterly,2026-09-02,2026-12-02,Jordan Lee,Passed; fuel polishing recommended.
+T-014,EQ-006,Chiller tube inspection and condenser cleaning,Quarterly,2026-08-18,2026-11-18,Priya Nair,Light scaling found; cleaned.
+T-015,EQ-012,ATS functional transfer test (utility to generator),Quarterly,2026-09-10,2026-12-10,Dana Kim,Transfer time 8 seconds; within spec.
+T-016,EQ-011,Switchgear breaker inspection and lubrication,Yearly,2025-11-22,2026-11-22,Dana Kim,Breakers cleaned and re-torqued.
+T-017,EQ-003,"Generator full service: oil, filters, coolant, belts",Yearly,2025-12-05,2026-12-05,Jordan Lee,Service kit on order; parts due Dec 1.
+T-018,EQ-005,"Chiller annual service: oil change, controls calibration",Yearly,2025-11-30,2026-11-30,Priya Nair,Controls calibrated; oil change scheduled.
+T-019,EQ-007,"CRAC annual service: coil cleaning, fan motor check",Yearly,2025-10-12,2026-10-12,Sam Carter,Coil cleaned; fan bearings replaced.
+T-020,EQ-010,AHU annual service: coil cleaning and sensor calibration,Yearly,2025-11-01,2026-11-01,Chris Novak,Temperature sensor drift corrected.
+T-021,EQ-002,UPS annual preventive maintenance by vendor,Yearly,2025-12-15,2026-12-15,Alex Morgan,Vendor visit booked for Dec 12.
+T-022,EQ-009,Chilled water pump seal replacement and alignment check,Yearly,2026-02-14,2027-02-14,Riley Chen,Seal kit in stores.

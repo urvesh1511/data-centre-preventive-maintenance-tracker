@@ -1,0 +1,13 @@
+equipment_id,name,type,location,manufacturer,model,install_date,criticality
+EQ-001,UPS-A,UPS,YYC-DC1 - Electrical Room A,Vertiv,Liebert EXL S1,2021-03-15,Critical
+EQ-002,UPS-B,UPS,YYC-DC1 - Electrical Room B,Vertiv,Liebert EXL S1,2021-03-15,Critical
+EQ-003,GEN-01,Generator,YYC-DC1 - Generator Yard,Cummins,QSK60-G8,2020-11-02,Critical
+EQ-004,GEN-02,Generator,YYC-DC1 - Generator Yard,Caterpillar,C32,2022-06-20,Critical
+EQ-005,CH-01,Chiller,YYC-DC1 - Chiller Plant,Trane,CenTraVac CVHE,2021-08-10,Critical
+EQ-006,CH-02,Chiller,YYC-DC1 - Chiller Plant,Trane,CenTraVac CVHE,2021-08-10,Critical
+EQ-007,CRAC-01,CRAC,YYC-DC1 - Data Hall A,Stulz,CyberAir 3,2021-04-22,High
+EQ-008,CRAH-02,CRAH,YYC-DC1 - Data Hall B,Vertiv,Liebert DSE,2022-01-18,High
+EQ-009,PUMP-01,Chilled Water Pump,YYC-DC1 - Chiller Plant,Armstrong,Design Envelope 4300,2021-08-10,High
+EQ-010,AHU-03,AHU,YYC-DC1 - Office / Support Wing,Daikin,Rebel DPS,2021-05-30,Medium
+EQ-011,SWGR-01,Main Switchgear,YYC-DC1 - Electrical Room A,Schneider Electric,MasterPact MTZ,2021-03-15,Critical
+EQ-012,ATS-01,Automatic Transfer Switch,YYC-DC1 - Electrical Room A,Eaton,ATC-900,2021-03-15,Critical

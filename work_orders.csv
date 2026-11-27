@@ -1,0 +1,9 @@
+work_order_id,task_id,equipment_id,title,technician,opened_date,due_date,status,priority,notes
+WO-1001,T-005,EQ-001,Investigate low battery jar voltage,Alex Morgan,2026-11-19,2026-12-03,Open,Medium,"Jar B-14 reading 12.1 V; re-test after equalize charge, replace if still low."
+WO-1002,T-009,EQ-008,Monthly CRAH filter replacement,Sam Carter,2026-10-15,2026-11-15,Closed,Low,Filters replaced and condensate drain cleared; no leaks found.
+WO-1003,T-014,EQ-006,Quarterly chiller tube cleaning,Priya Nair,2026-11-18,2026-11-25,Open,High,"Light scaling found on condenser tubes; cleaning done, re-inspect in 30 days."
+WO-1004,T-019,EQ-007,CRAC annual service - fan bearing replacement,Sam Carter,2026-10-12,2026-10-30,Closed,Medium,Fan bearings replaced; unit back in service Oct 14.
+WO-1005,T-011,EQ-002,UPS battery impedance test - replacement plan,Alex Morgan,2026-11-25,2026-12-20,Open,High,Two jars flagged; order replacements for Q1 2027 install window.
+WO-1006,T-016,EQ-011,Annual switchgear breaker inspection,Dana Kim,2026-11-22,2026-11-29,Open,Medium,Breakers cleaned and re-torqued; one auxiliary contact to be replaced.
+WO-1007,T-020,EQ-010,AHU sensor calibration,Chris Novak,2026-11-01,2026-11-15,Closed,Low,Temperature sensor drift corrected; readings verified against handheld meter.
+WO-1008,T-004,EQ-007,CRAC filter replacement,Sam Carter,2026-11-20,2026-12-04,Open,Low,Filter dusty; replace at next monthly service visit.
